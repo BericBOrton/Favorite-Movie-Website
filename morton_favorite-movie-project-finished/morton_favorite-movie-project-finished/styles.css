@@ -1,0 +1,57 @@
+body {
+    background-color: rgb(113, 136, 178);
+
+}
+header{
+    display:flex;
+    flex-flow: row wrap;
+    justify-content:left;
+    align-items: left;
+}
+body{
+    text-align: justify;
+}
+
+h1, h2{
+    color: rgb(152, 39, 39);
+    font-style: oblique;
+    
+}
+h1, h2, footer{
+    font-family: "Montserrat Underline", sans-serif;
+    
+}
+p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 800;
+    color: rgb(55, 51, 51);
+}
+a{
+    text-decoration: overline;
+    font-weight: 700;
+}
+a:hover{
+    text-decoration: underline;
+}
+ol{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 800;
+    color: rgb(55, 51, 51);   
+}
+
+ul{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 800;
+    color: rgb(55, 51, 51);   
+}
+h3{
+    font-size: xx-large;
+  font-family:"Bebas Neue";
+  color: rgb(220, 213, 213);
+}
+h4{
+    font-family: "Montserrat Underline", sans-serif;
+    color: rgb(152, 39, 39);
+    font-style: oblique;
+    font-size: xx-large;
+}
